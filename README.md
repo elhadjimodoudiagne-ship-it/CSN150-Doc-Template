@@ -19,10 +19,15 @@ Set up ESP32 and Arduino enviornment. Execute sketch " Wifiscanner".
 
 ## Steps I followed
 
-1. Created a GitHub account.
-2. Forked the CSN150-Doc-Template repository.
-3. Downloaded and installed Arduino IDE on my Windows laptop.
-4. Opened Arduino IDE to prepare for the ESP32 setup.
+## Steps I followed
+1. Created a GitHub account and forked the professor's repository.
+2. Installed Arduino IDE on my Windows laptop.
+3. Connected the ESP32-CAM to my laptop using the USB adapter.
+4. Identified COM8 as the correct communication port.
+5. Installed ESP32 board support in Arduino IDE.
+6. Selected AI Thinker ESP32-CAM as the board.
+7. Created and uploaded the Blink Sketch.
+8. Successfully made the ESP32-CAM LED blink.
 ## Problems and Solutions
 Note your problems or errors here.  Google any error you may come across, and not what you tried (even if it does not work), and what was the final answer. Document your errors and solutions that worked for you.  
 
