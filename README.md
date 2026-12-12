@@ -18,8 +18,11 @@ Set up ESP32 and Arduino enviornment. Execute sketch " Wifiscanner".
 ##### AI GPTs used
 
 ## Steps I followed
-1. Write the steps you followed here.  This way you can keep track of where you might have messed up if the project does not work. 
 
+1. Created a GitHub account.
+2. Forked the CSN150-Doc-Template repository.
+3. Downloaded and installed Arduino IDE on my Windows laptop.
+4. Opened Arduino IDE to prepare for the ESP32 setup.
 ## Problems and Solutions
 Note your problems or errors here.  Google any error you may come across, and not what you tried (even if it does not work), and what was the final answer. Document your errors and solutions that worked for you.  
 
